@@ -3,7 +3,6 @@
 ## Folder Structure
 - `app.py` — Streamlit web app (supports **both images and videos**, ISO 6346 ID analysis, and structured report downloads)
 - `docs/` — project plans and first review documentation (`plan.md`, `working_plan.md`, `first_review.md`)
-- `models/` — pretrained `yolo11n.pt` and trained `best.pt`
 - `src/` — Python modules:
   - `prepare_data.py` — deduplicate & split raw datasets
   - `train.py` — train YOLO11n and evaluate on `val` and `test`
