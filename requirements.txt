@@ -1,0 +1,6 @@
+ultralytics
+streamlit
+reportlab
+# Optional stronger OCR (if supported by your Python version):
+# paddleocr
+# easyocr
